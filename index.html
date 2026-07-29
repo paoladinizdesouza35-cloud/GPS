@@ -3,19 +3,22 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Persistência PFE</title>
+    <title>Mini GPS</title>
     <link rel="stylesheet" href="style.css">
 </head>
 <body>
 
-    <h1>Mini GPS</h1>
+    <h1>📍 Mini GPS</h1>
+    <img src="img/mapa.webp" alt="Imagem de fundo" class="fundo">
 
-    <div id="gps">
-        <h3>📍 Localização Atual</h3>
+    <div class="gps">
+        <h2>Localização Atual</h2>
         <p id="coords">Carregando...</p>
     </div>
 
-    <div id="ultima"></div>
+    <div class="ultima">
+        <h3 id="ultimaLocalizacao"></h3>
+    </div>
 
     <div id="papel" draggable="true">📄</div>
 

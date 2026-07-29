@@ -1,42 +1,64 @@
 body{
+    margin: 0;
     font-family: Arial, Helvetica, sans-serif;
-    background:#f2f2f2;
-    text-align:center;
+
+    /* Imagem de fundo */
+    .fundo {
+    position: fixed;    
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;  
+    z-index: -1;   
+}
+
+    /* Centralizar conteúdo */
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+
+    min-height: 100vh;
+    text-align: center;
 }
 
 h1{
-    margin-top:20px;
+    color: rgb(248, 245, 245);
+    text-shadow: 2px 2px 5px black;
 }
 
-#gps{
-    width:300px;
-    margin:20px auto;
-    padding:20px;
-    border-radius:10px;
-    background:#222;
-    color:white;
-    box-shadow:0 0 10px rgba(0,0,0,.3);
+.gps{
+    width: 320px;
+    background: rgba(0, 0, 0, 0.75);
+    color: #e1d5d5fd;
+    padding: 20px;
+    border-radius: 15px;
+    text-align: center;
+    box-shadow: 0 0 10px black;
 }
 
-#ultima{
-    margin:20px;
-    font-weight:bold;
+.ultima{
+    margin-top: 20px;
+    color: white;
+    font-weight: bold;
+    text-shadow: 2px 2px 5px black;
 }
 
 #papel{
-    position:absolute;
-    left:80px;
-    bottom:120px;
-    font-size:60px;
-    cursor:grab;
+    position: absolute;
+    top: 30px;
+    left: 30px;
+    font-size: 60px;
+    cursor: grab;
 }
 
 #lixeira{
-    position:absolute;
-    right:80px;
-    bottom:100px;
-    font-size:70px;
-    border:2px dashed #555;
-    padding:20px;
-    border-radius:10px;
+    position: absolute;
+    bottom: 30px;
+    right: 30px;
+    font-size: 70px;
+    border: 3px dashed white;
+    padding: 10px;
+    border-radius: 10px;
 }
